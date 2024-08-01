@@ -1,8 +1,6 @@
 ```js
  "scripts": { 
-   "clean": "rimraf node_modules **/*/node_modules",
-   
-
+   "clean": "rimraf node_modules **/*/node_modules"
 }
 
 
